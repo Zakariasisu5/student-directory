@@ -12,11 +12,6 @@ function ProfileCard({ student, onToggleActive }) {
       </div>
       
       <div className="card-body">
-        <div className="track-section">
-          <span className="label">Track:</span>
-          <span className="track-name">{student.track}</span>
-        </div>
-        
         <p className="bio">{student.bio}</p>
         
         <div className="skill-section">
